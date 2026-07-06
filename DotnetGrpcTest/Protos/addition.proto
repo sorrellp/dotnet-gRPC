@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option csharp_namespace = "DotnetGrpcTest";
+
+package addition;
+
+// The greeting service definition.
+service Addition {
+  // Sends a greeting
+  rpc AddNumbers (AdditionRequest) returns (AdditionResponse);
+}
+
+// The request message containing the user's name.
+message AdditionRequest {
+  int32 value1 = 1;
+  int32 value2 = 2;
+}
+
+// The response message containing the greetings.
+message AdditionResponse {
+  int32 sum = 1;
+}
